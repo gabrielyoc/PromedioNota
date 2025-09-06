@@ -1,4 +1,4 @@
-# PromedioNota
+# Gestor_DeNotas_Academicas
 El proyecto Gestor de Notas Académicas tiene como objetivo principal crear un programa que funcione desde la consola y permita llevar un control ordenado de los cursos y calificaciones de un estudiante.
 A través de un menú interactivo con diferentes opciones, el usuario podrá registrar, consultar, modificar, eliminar y revisar notas de forma sencilla y rápida.
 Además de ser práctico, este proyecto pone en acción conceptos clave de programación como estructuras de datos (pilas, colas), búsquedas y métodos de ordenamiento.
